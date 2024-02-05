@@ -36,10 +36,11 @@ CHANGED_AT_COLUMN=changed_at
 # CSV of tables to exclude from CDC
 EXCLUDE=
 
-# Enable or disable anonymous telemetry data capturing about general usage
+# Enable or disable telemetry, default enabled
 TELEMETRY=true
 
-# For Inspecta Pro and Enterprise users; gives access to additional supported drivers and other features
+# Required license key for usage
+# Get your free, personal use, license here: https://inspectadb.org/getting-started
 LICENSE_KEY=
 ```
 
