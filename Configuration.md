@@ -36,6 +36,7 @@ CHANGED_AT_COLUMN=changed_at
 # CSV of tables to exclude from CDC
 EXCLUDE=
 
+# 'on', 'anonymous', or 'off'
 # Learn more: https://github.com/inspectadb/inspectadb/wiki/Telemetry
 TELEMETRY=on
 
