@@ -36,8 +36,8 @@ CHANGED_AT_COLUMN=changed_at
 # CSV of tables to exclude from CDC
 EXCLUDE=
 
-# Enable or disable telemetry, default enabled
-TELEMETRY=true
+# Learn more: https://github.com/inspectadb/inspectadb/wiki/Telemetry
+TELEMETRY=on
 
 # Required license key for usage
 # Get your free, personal use, license here: https://inspectadb.org/getting-started
