@@ -1,6 +1,6 @@
 Inspecta collects telemetry data on use to help us improve it.
 
-### What is captured?
+# What is captured?
 
 - App Version
 - Command
@@ -15,7 +15,7 @@ Inspecta collects telemetry data on use to help us improve it.
 - No. of tables synchronised
 
 
-### Can it be configured?
+# Can it be configured?
 
 Yes, the following configuration options are available:
 
